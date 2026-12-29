@@ -1,0 +1,41 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jwhengeveld/openworld-engine/main/docs/schema/pack-2.schema.json",
+  "formaat": 2,
+  "soort": "uitbreiding",
+  "id": "sportwagens",
+  "naam": "Sportwagens",
+  "beschrijving": "Op straat rijden en staan alleen sportieve wagens.",
+  "beschrijvingen": {
+    "en": "Only sporty cars drive and park in the streets."
+  },
+  "versie": "1.0.0",
+  "engineMin": "2.5.0",
+  "maker": {
+    "naam": "Jan Willem Hengeveld",
+    "github": "jwhengeveld"
+  },
+  "contact": "https://github.com/jwhengeveld/openworld-engine/issues",
+  "repository": "https://github.com/jwhengeveld/openworld-sportwagens",
+  "licentie": {
+    "code": "MIT"
+  },
+  "bronvermelding": [],
+  "leeftijd": {
+    "min": 0
+  },
+  "afhankelijk": [],
+  "code": {
+    "ingang": [
+      "uitbreiding.js"
+    ]
+  },
+  "aantalBestanden": 1,
+  "totaalBytes": 278,
+  "bestanden": [
+    {
+      "pad": "uitbreiding.js",
+      "grootte": 278,
+      "hash": "cdc66689c14e8cb230897e73546cdcfbeaaad748b43c8ec329fa3b38a44a04b8"
+    }
+  ]
+}
