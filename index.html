@@ -8,13 +8,13 @@
 <h1>Sportwagens</h1>
 <p>Op straat rijden en staan alleen sportieve wagens.</p>
 <p><a id="speel" href="https://jwhengeveld.github.io/openworld-engine/spel/?pakket=jwhengeveld/openworld-sportwagens"><img src="knop.svg" width="232" height="44" alt="Gebruik deze uitbreiding"></a></p>
-<p>Dit is een uitbreiding voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.0.0, 1 kB, van jwhengeveld.</p>
+<p>Dit is een uitbreiding voor de <a href="https://github.com/jwhengeveld/openworld-engine">Openworld Engine</a>: versie 1.0.1, 1 kB, van Jan Willem Hengeveld.</p>
 <p>In een andere versie van het spel vul je bij Instellingen dit adres in: <code id="adres">pack.json</code></p>
 <h2>Hoe dit met de engine werkt</h2>
 <p>Deze repository bevat alleen de uitbreiding. Het spel zelf, de Openworld Engine, staat ergens anders en verandert hier niet door.</p>
 <p>In <code>pack.json</code> staat van elk bestand de grootte en een controlegetal (SHA-256). Het spel leest eerst die lijst en haalt daarna alleen op wat het nog niet heeft. Elk bestand wordt nagekeken en dan op het apparaat van de speler bewaard. Er zit geen server tussen: de bestanden komen rechtstreeks van hier.</p>
 <p>Staat er in <code>pack.json</code> een hoger nummer bij <code>versie</code>, dan biedt het spel de nieuwe versie aan wie dit pakket al heeft. Alleen de bestanden die veranderd zijn worden opnieuw opgehaald.</p>
-<p><code>engineMin</code> (hier 2.4.2) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
+<p><code>engineMin</code> (hier 2.5.0) is de laagste versie van de engine waarmee dit werkt. Een ouder spel weigert het pakket en zegt waarom.</p>
 <p>Iedereen kan dit pakket toevoegen door in het spel <code>jwhengeveld/openworld-sportwagens</code> in te vullen. In de lijst van goedgekeurde steden en spellen, die het spel zelf laat zien, komt het pas als de maker van de engine het in <code>aanbod.json</code> van de engine zet.</p>
 <p>Meer hierover: <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/STADSPAKKET.md">het formaat van een pakket</a> en <a href="https://github.com/jwhengeveld/openworld-engine/blob/main/docs/AANBOD.md">het aanbod</a>.</p>
 <h2>Bronnen</h2>

@@ -8,7 +8,7 @@
   "beschrijvingen": {
     "en": "Only sporty cars drive and park in the streets."
   },
-  "versie": "1.0.0",
+  "versie": "1.0.1",
   "engineMin": "2.5.0",
   "maker": {
     "naam": "Jan Willem Hengeveld",
@@ -32,10 +32,6 @@
   "aantalBestanden": 1,
   "totaalBytes": 278,
   "bestanden": [
-    {
-      "pad": "uitbreiding.js",
-      "grootte": 278,
-      "hash": "cdc66689c14e8cb230897e73546cdcfbeaaad748b43c8ec329fa3b38a44a04b8"
-    }
+    { "pad": "uitbreiding.js", "grootte": 278, "hash": "cdc66689c14e8cb230897e73546cdcfbeaaad748b43c8ec329fa3b38a44a04b8" }
   ]
 }
